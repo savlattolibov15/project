@@ -1,0 +1,46 @@
+.navbar{
+    height:100px;
+    width: 100%;
+    background-color: black;
+    color:white;
+}
+.routes{
+    margin-left: 400px;
+    color:aliceblue;
+    display: flex;
+    margin-right: 20px;
+}
+.Home{
+    height:600px;
+    width:100%;
+    background-color: black;
+    color:white
+}
+.About{
+    height:650px;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+.aboutbutton{
+background-color: green;
+color: white;
+border: none;
+border-radius: 3px;
+}
+.tool{
+    margin-left:50px;
+    height: 100px;
+    width: 150px;
+}
+.Apps{
+ height:400px;
+ width: 100%;
+ background-color: black;
+ display: flex;
+}
+.contacts{
+    height:400px;
+    width:100%;
+    background-color: black;
+}
